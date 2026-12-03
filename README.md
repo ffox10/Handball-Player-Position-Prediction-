@@ -40,3 +40,17 @@ The application of factor analysis in this study served multiple purposes: (1) t
 
 
 ## 3. Results
+
+### Descriptive statistics
+#### Table 1. Distribution of Players by Playing Position
+
+| Position | N | % |
+|---|---:|---:|
+| CB | 45 | 16.61% |
+| LB | 54 | 19.93% |
+| RB | 36 | 13.28% |
+| LW | 52 | 19.19% |
+| RW | 42 | 15.50% |
+| P | 42 | 15.50% |
+| **Total** | **271** | **100.00%** |
+
