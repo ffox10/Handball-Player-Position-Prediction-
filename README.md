@@ -9,10 +9,10 @@ The aim of the analysis is to determine whether on-field performance indicators 
 
 ## 2. Research Design
 
-### Sample 
-* **Dataset:** The study sample consists of 271 players who competed in the German Handball Bundesliga 1 during the 2023/24 season. Player data were collected from the league's official website (www.daikin-hbl.de). The analysis exclusively includes players of the six basic positions in handball – center back (CB), left back (LB), right back (RB), left wing (LW), right wing (RW), and pivot (P). Goalkeepers were not included in the study, as their role is specific and their statistics are incomparable to those of other positions.
+* ### Sample 
+The study sample consists of 271 players who competed in the German Handball Bundesliga 1 during the 2023/24 season. Player data were collected from the league's official website (www.daikin-hbl.de). The analysis exclusively includes players of the six basic positions in handball – center back (CB), left back (LB), right back (RB), left wing (LW), right wing (RW), and pivot (P). Goalkeepers were not included in the study, as their role is specific and their statistics are incomparable to those of other positions.
 
-### Variables
+* ### Variables
 
 #### Variable Description
 
@@ -31,7 +31,7 @@ The aim of the analysis is to determine whether on-field performance indicators 
 | Yellow Cards | Total number of yellow cards received by the player. |
 | Red Cards | Total number of red cards received by the player, resulting in disqualification from the match. |
 
-### Methodology
+* ### Methodology
 
 1. **Factor analysis (FA):** Due to the large number of related predictor variables, factor analysis was applied as a method for dimensionality reduction and extraction of common factors. This method allows latent factors that explain the structure of the data to be identified from a set of interrelated variables, thereby reducing the number of variables with minimal loss of information. In practice, factor (or component) analysis groups variables that are highly correlated with each other and separates those that are not, creating new composite variables of factor scores that can be used in further analyses. 
 The application of factor analysis in this study served multiple purposes: (1) to reduce the predictors to a smaller number of representative factors for easier inclusion in the multinomial regression, (2) to mitigate multicollinearity among the original variables (high inter-correlation among the performance indicators could compromise the stability of the regression model), and (3) to potentially improve the fulfillment of the linearity assumption of the relationship with the logit (since factor scores, as linear combinations of variables, may have a simpler relationship to the log-odds in the logistic regression model).
