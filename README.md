@@ -41,7 +41,7 @@ The application of factor analysis in this study served multiple purposes: (1) t
 
 ## 3. Results
 
-### **1.** Descriptive statistics
+### 1. Descriptive statistics
 * #### Table 1. Distribution of Players by Playing Position
 
 | Position | N | % |
@@ -96,7 +96,7 @@ Overall, the large ranges and relatively high standard deviations relative to th
 
 Table 3 shows the total number of performances achieved by variables and player positions, providing an overview of the overall distribution of performance in the sample of handball players. It consolidates key performance indicators, including offensive (goals, assists, successful shots), defensive (blocks, steals, ejections), and technical-tactical indicators (technical fouls, yellow/ red cards, penalties), arranged by player position (CB, LB, LW, P, RB, RW). This table is significant because it provides insight into the overall contribution of each position to different segments of the game, which serves as the basis for a later analysis of the variations and patterns that differentiate the positions.
 
-2. ### Factor analysis
+### 2. Factor analysis
 
 #### Table 4. Communalities
 
