@@ -41,7 +41,7 @@ The application of factor analysis in this study served multiple purposes: (1) t
 
 ## 3. Results
 
-1. ### Descriptive statistics
+**1.** ### Descriptive statistics
 * #### Table 1. Distribution of Players by Playing Position
 
 | Position | N | % |
