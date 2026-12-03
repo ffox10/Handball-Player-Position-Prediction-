@@ -42,7 +42,7 @@ The application of factor analysis in this study served multiple purposes: (1) t
 ## 3. Results
 
 ### Descriptive statistics
-#### Table 1. Distribution of Players by Playing Position
+* #### Table 1. Distribution of Players by Playing Position
 
 | Position | N | % |
 |---|---:|---:|
@@ -57,7 +57,7 @@ The application of factor analysis in this study served multiple purposes: (1) t
 As shown in Table 1, the largest number of players come from the left back position (n = 54; 19.93%) and the left wing (n = 52; 19.19%), while the fewest players are in the right back position (n = 36; 13.28%). The remaining positions are represented in roughly equal proportions: center back (n = 45; 16.61%), right wing (n = 42; 15.50%), and pivot (n = 42; 15.50%).
 
 
-#### Table 2. Descriptive Statistics of Quantitative Variables
+* #### Table 2. Descriptive Statistics of Quantitative Variables
 
 | Variable | Mean | Standard Deviation | Minimum | Maximum |
 |---|---:|---:|---:|---:|
@@ -78,7 +78,7 @@ Table 2 shows the basic measures for all analyzed indicators in a sample of 271 
 Overall, the large ranges and relatively high standard deviations relative to the means confirm the variability in player performance. Such a data structure justifies the application of factor analysis to reduce and group the related variables.
 
 
-#### Table 3. Distribution of Performance Indicators by Playing Position
+* #### Table 3. Distribution of Performance Indicators by Playing Position
 
 | Variable | CB | LB | LW | P | RB | RW |
 |---|---:|---:|---:|---:|---:|---:|
