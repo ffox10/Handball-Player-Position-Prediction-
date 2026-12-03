@@ -94,7 +94,7 @@ Overall, the large ranges and relatively high standard deviations relative to th
 | 2 Min Exclusion | 200 | 347 | 134 | 500 | 256 | 86 |
 | Red Cards | 13 | 14 | 7 | 22 | 5 | 3 |
 
-Table 4 shows the total number of performances achieved by variables and player positions, providing an overview of the overall distribution of performance in the sample of handball players. It consolidates key performance indicators, including offensive (goals, assists, successful shots), defensive (blocks, steals, ejections), and technical-tactical indicators (technical fouls, yellow/ red cards, penalties), arranged by player position (CB, LB, LW, P, RB, RW). This table is significant because it provides insight into the overall contribution of each position to different segments of the game, which serves as the basis for a later analysis of the variations and patterns that differentiate the positions.
+Table 3 shows the total number of performances achieved by variables and player positions, providing an overview of the overall distribution of performance in the sample of handball players. It consolidates key performance indicators, including offensive (goals, assists, successful shots), defensive (blocks, steals, ejections), and technical-tactical indicators (technical fouls, yellow/ red cards, penalties), arranged by player position (CB, LB, LW, P, RB, RW). This table is significant because it provides insight into the overall contribution of each position to different segments of the game, which serves as the basis for a later analysis of the variations and patterns that differentiate the positions.
 
 ### Factor analysis
 
