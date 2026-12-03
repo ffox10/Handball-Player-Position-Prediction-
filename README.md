@@ -41,7 +41,7 @@ The application of factor analysis in this study served multiple purposes: (1) t
 
 ## 3. Results
 
-### Descriptive statistics
+1. ### Descriptive statistics
 * #### Table 1. Distribution of Players by Playing Position
 
 | Position | N | % |
@@ -96,9 +96,9 @@ Overall, the large ranges and relatively high standard deviations relative to th
 
 Table 3 shows the total number of performances achieved by variables and player positions, providing an overview of the overall distribution of performance in the sample of handball players. It consolidates key performance indicators, including offensive (goals, assists, successful shots), defensive (blocks, steals, ejections), and technical-tactical indicators (technical fouls, yellow/ red cards, penalties), arranged by player position (CB, LB, LW, P, RB, RW). This table is significant because it provides insight into the overall contribution of each position to different segments of the game, which serves as the basis for a later analysis of the variations and patterns that differentiate the positions.
 
-### Factor analysis
+2. ### Factor analysis
 
-### Table 4. Communalities
+#### Table 4. Communalities
 
 | Variable | Extraction |
 |---|---:|
@@ -116,3 +116,41 @@ Table 3 shows the total number of performances achieved by variables and player 
 | Red Cards | 0.586 |
 | Height | 0.878 |
 | Weight | 0.873 |
+
+Table 4 shows the communality values for each of the analyzed variables, which represents the amount of variance that the common factors were able to capture from the original variables. The higher the communality value, the better the variable is explained by the factors identified during the analysis. Overall, most variables show satisfactory communality values (above 0.6), confirming that the factors adequately explained the data structure. These results provide a basis for interpreting the latent dimensions underlying the observed sports performance and behavior.
+
+#### Table 5. Total Variance Explained
+
+| Component | Initial Eigenvalues (Total) | Variance Explained Before Rotation (%) | Cumulative Variance (%) | Variance Explained After Rotation (%) |
+|---|---:|---:|---:|---:|
+| 1 | 5.193 | 37.093% | 37.093% | 29.443% |
+| 2 | 2.965 | 21.181% | 58.275% | 20.743% |
+| 3 | 1.727 | 12.337% | 70.612% | 13.854% |
+| 4 | 1.002 | 7.157% | 77.769% | 13.730% |
+
+Table 7 shows the initial values of the eigenvalues and the corresponding percentages of variance explained. Based on Kaiser's criterion (retaining components with eigenvalue > 1), four components were extracted, which together explain 77.77% of the total variance in the data. After rotation, the percentage of explained variance has a different distribution. Accordingly, the first component accounted for 29.443% of the variance, the second 20.743%, the third 13.854%, and the fourth 13.730%. After rotation, the distribution of variance is fairly balanced, with no factor clearly dominating.
+
+#### Table 6. Rotated Component Matrix (Varimax Rotation)
+
+| Variable | Component 1 | Component 2 | Component 3 | Component 4 |
+|---|---:|---:|---:|---:|
+| Technical Faults | 0.927 |  |  |  |
+| Assists | 0.912 |  |  |  |
+| Missed | 0.908 |  |  |  |
+| Field Goals | 0.843 |  |  |  |
+| Goals | 0.740 |  |  |  |
+| Games Played | 0.463 |  |  |  |
+| 2 Min Exclusion |  | 0.842 |  |  |
+| Blocks |  | 0.783 |  |  |
+| Yellow Cards |  | 0.770 |  |  |
+| Red Cards |  | 0.765 |  |  |
+| Penalty Goals |  |  | 0.868 |  |
+| Steals |  |  | 0.684 |  |
+| Height |  |  |  | 0.908 |
+| Weight |  |  |  | 0.900 |
+
+* **The first component** includes variables related to offensive performance: Technical Faults (0.927), Assists (0.912), Missed (0.908), Field Goals (0.843) and Goals (0.740), which indicate a dimension of offensive volume and technical-tactical engagement.
+* **The second component** groups variables 2 Min Exclusion (0.842), Blocks (0.783), Yellow Cards (0.770), and Red Cards (0.765), which are indicators of defensive aggression and fouls.
+* **The third component** is specific as it includes Penalty Goals (0.868), which represents special situations (executing penalties).
+* **The fourth component** groups Height (0.908) and Weight (0.900), which clearly represents a dimension of anthropometric characteristics.
+ 
