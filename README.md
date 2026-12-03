@@ -54,3 +54,65 @@ The application of factor analysis in this study served multiple purposes: (1) t
 | P | 42 | 15.50% |
 | **Total** | **271** | **100.00%** |
 
+As shown in Table 1, the largest number of players come from the left back position (n = 54; 19.93%) and the left wing (n = 52; 19.19%), while the fewest players are in the right back position (n = 36; 13.28%). The remaining positions are represented in roughly equal proportions: center back (n = 45; 16.61%), right wing (n = 42; 15.50%), and pivot (n = 42; 15.50%).
+
+
+#### Table 2. Descriptive Statistics of Quantitative Variables
+
+| Variable | Mean | Standard Deviation | Minimum | Maximum |
+|---|---:|---:|---:|---:|
+| Goals | 52.42 | 41.38 | 0 | 179 |
+| Missed | 31.15 | 27.41 | 0 | 139 |
+| Assists | 48.18 | 36.41 | 0 | 170 |
+| Field Goals | 4.24 | 13.89 | 0 | 92 |
+| Penalty Goals | 19.72 | 24.66 | 0 | 127 |
+| Technical Faults | 17.33 | 17.33 | 0 | 85 |
+| Steals | 3.18 | 3.64 | 0 | 17 |
+| Blocks | 2.71 | 4.65 | 0 | 24 |
+| Yellow Cards | 0.79 | 1.58 | 0 | 13 |
+| 2 Min Exclusion | 5.62 | 6.18 | 0 | 38 |
+| Red Cards | 0.24 | 0.62 | 0 | 4 |
+
+Table 2 shows the basic measures for all analyzed indicators in a sample of 271 players. The offensive performance shows a wide range: an average of 52.42 goals and 48.18 assists were recorded, along with 31.15 misses. The Penalty Goals variable averages 19.72. The values for Field Goals (4.24, SD = 13.89; 0-92) and Technical Faults (17.33, SD = 17.33; 0-85) also indicate pronounced variability in attacking tasks and technical faults.
+
+Overall, the large ranges and relatively high standard deviations relative to the means confirm the variability in player performance. Such a data structure justifies the application of factor analysis to reduce and group the related variables.
+
+
+#### Table 3. Distribution of Performance Indicators by Playing Position
+
+| Variable | CB | LB | LW | P | RB | RW |
+|---|---:|---:|---:|---:|---:|---:|
+| Goals | 2450 | 2721 | 2181 | 2163 | 2661 | 2031 |
+| Missed | 1655 | 2215 | 902 | 805 | 1992 | 873 |
+| Field Goals | 2376 | 2685 | 1632 | 2160 | 2502 | 1703 |
+| Penalty Goals | 74 | 36 | 549 | 3 | 159 | 328 |
+| Assists | 1761 | 1556 | 150 | 237 | 1478 | 162 |
+| Technical Faults | 1323 | 1277 | 180 | 559 | 1156 | 202 |
+| Blocks | 83 | 223 | 22 | 328 | 76 | 3 |
+| Steals | 124 | 178 | 160 | 121 | 116 | 164 |
+| Yellow Cards | 37 | 41 | 12 | 96 | 25 | 4 |
+| 2 Min Exclusion | 200 | 347 | 134 | 500 | 256 | 86 |
+| Red Cards | 13 | 14 | 7 | 22 | 5 | 3 |
+
+Table 4 shows the total number of performances achieved by variables and player positions, providing an overview of the overall distribution of performance in the sample of handball players. It consolidates key performance indicators, including offensive (goals, assists, successful shots), defensive (blocks, steals, ejections), and technical-tactical indicators (technical fouls, yellow/ red cards, penalties), arranged by player position (CB, LB, LW, P, RB, RW). This table is significant because it provides insight into the overall contribution of each position to different segments of the game, which serves as the basis for a later analysis of the variations and patterns that differentiate the positions.
+
+### Factor analysis
+
+### Table 4. Communalities
+
+| Variable | Extraction |
+|---|---:|
+| Games Played | 0.498 |
+| Goals | 0.929 |
+| Missed | 0.908 |
+| Field Goals | 0.879 |
+| Penalty Goals | 0.792 |
+| Assists | 0.849 |
+| Technical Faults | 0.885 |
+| Steals | 0.633 |
+| Blocks | 0.754 |
+| Yellow Cards | 0.619 |
+| 2 Min Exclusion | 0.805 |
+| Red Cards | 0.586 |
+| Height | 0.878 |
+| Weight | 0.873 |
