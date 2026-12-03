@@ -10,11 +10,11 @@ The aim of the analysis is to determine whether on-field performance indicators 
 ## 2. Research Design
 
 ### Sample 
-The study sample consists of 271 players who competed in the German Handball Bundesliga 1 during the 2023/24 season. Player data were collected from the league's official website (www.daikin-hbl.de). The analysis exclusively includes players of the six basic positions in handball – center back (CB), left back (LB), right back (RB), left wing (LW), right wing (RW), and pivot (P). Goalkeepers were not included in the study, as their role is specific and their statistics are incomparable to those of other positions.
+* **Dataset:** The study sample consists of 271 players who competed in the German Handball Bundesliga 1 during the 2023/24 season. Player data were collected from the league's official website (www.daikin-hbl.de). The analysis exclusively includes players of the six basic positions in handball – center back (CB), left back (LB), right back (RB), left wing (LW), right wing (RW), and pivot (P). Goalkeepers were not included in the study, as their role is specific and their statistics are incomparable to those of other positions.
 
 ### Variables
 
-## Variable Description
+#### Variable Description
 
 | Variable | Description |
 |---|---|
